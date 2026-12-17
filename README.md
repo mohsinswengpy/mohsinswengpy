@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/banner.svg" alt="Mohsin Khan, aspiring DevOps engineer. A packet travels from a lab network through an IPsec tunnel to an AWS VPC." width="100%" />
+<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/banner.svg" alt="Mohsin Khan, network engineer. A packet travels from a lab network through an IPsec tunnel to a branch office." width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=5EEAD4&center=true&vCenter=true&width=760&height=45&lines=Networks+first.+Then+Linux.+Then+Cloud.;CCNA+%E2%86%92+Linux+%E2%86%92+AWS+%E2%86%92+Automation;Designing+secure+and+redundant+networks;Open+to+freelance+network+projects" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=5EEAD4&center=true&vCenter=true&width=760&height=45&lines=Networks+first.;CCNA+%E2%86%92+Python+%E2%86%92+Cloud+%E2%86%92+Automation;Designing+secure+and+redundant+networks;Open+to+freelance+network+projects" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -17,7 +17,7 @@
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/sec-about.svg" alt="whoami" width="100%" />
 
-I am a Software Engineering student who builds enterprise networks in the lab: VLANs, OSPF, HSRP, NAT, ACLs and IPsec VPNs. I am now moving toward **DevOps** by learning three things side by side: **CCNA**, **Linux** and **AWS**. After that comes Git, Docker, Terraform, CI/CD and Kubernetes.
+I am a Software Engineering student and **network engineer** who builds enterprise networks in the lab: VLANs, OSPF, HSRP, NAT, ACLs and IPsec VPNs. I am now moving into **cloud** — learning AWS and Python network automation, with **CCNA** already completed. I also work with **Power BI, MS Excel and MS Word** for documentation and reporting.
 
 I also build real software. I wrote a desktop POS system that a working pharmacy uses.
 
@@ -32,13 +32,28 @@ I also build real software. I wrote a desktop POS system that a working pharmacy
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/divider.svg" alt="" width="100%" />
 
+## 01 · Now
+
+- ✅ **CCNA** — completed
+- ✅ **Python** — completed
+- 🔄 **Cloud** — learning AWS (VPC, EC2, hybrid)
+- 🔄 **Python network automation** — Netmiko, Paramiko
+- 📚 **Documentation** — MS Word / MS Excel / Power BI for network reports
+- 🎯 **Target** — AWS Solutions Architect Associate, then CCNP
+
+<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/divider.svg" alt="" width="100%" />
+
+## 02 · Journey
+
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/sec-journey.svg" alt="quest status" width="100%" />
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/quest.svg" alt="DevOps quest log: networking labs cleared, CCNA, Linux and AWS in progress, then Git and Docker, IaC and CI/CD, and Kubernetes ahead." width="100%" />
+<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/quest.svg" alt="Network quest log: networking labs, CCNA and Python cleared; cloud in progress; automation and monitoring ahead." width="100%" />
 </div>
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/divider.svg" alt="" width="100%" />
+
+## 03 · Terminal
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/sec-terminal.svg" alt="tail -f lab-session.log" width="100%" />
 
@@ -47,6 +62,8 @@ I also build real software. I wrote a desktop POS system that a working pharmacy
 </div>
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/divider.svg" alt="" width="100%" />
+
+## 04 · Featured project
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/sec-featured.svg" alt="cat featured-project.md" width="100%" />
 
@@ -57,6 +74,8 @@ I also build real software. I wrote a desktop POS system that a working pharmacy
 **Highlights:** VLAN segmentation, Router-on-a-Stick, HSRP high availability, OSPF, LACP EtherChannel, DHCP, NAT/PAT with VPN exemption, extended ACLs, port security, SSH, site-to-site IPsec VPN.
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/divider.svg" alt="" width="100%" />
+
+## 05 · Networking projects
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/sec-projects.svg" alt="ls networking-projects/" width="100%" />
 
@@ -157,8 +176,11 @@ I also build real software. I wrote a desktop POS system that a working pharmacy
 | 🔄 | **Hybrid cloud lab:** a lab network connected to an AWS VPC over a Site-to-Site IPsec VPN |
 | 🔄 | **ConfigGuardian:** Python and Netmiko config backup and audit |
 | ⏳ | **BGP and multi-site WAN**, then **monitoring** with Zabbix and Grafana |
+| ⏳ | **AWS Solutions Architect Associate** — target 2027 |
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/divider.svg" alt="" width="100%" />
+
+## 06 · Desktop software
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/sec-software.svg" alt="cat desktop-software.md" width="100%" />
 
@@ -189,6 +211,8 @@ I also build real software. I wrote a desktop POS system that a working pharmacy
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/divider.svg" alt="" width="100%" />
 
+## 07 · Earlier experiments
+
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/sec-data.svg" alt="ls data-and-ml/" width="100%" />
 
 <details>
@@ -210,23 +234,27 @@ I also build real software. I wrote a desktop POS system that a working pharmacy
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/divider.svg" alt="" width="100%" />
 
+## 08 · Stack
+
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/sec-stack.svg" alt="cat stack.txt" width="100%" />
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/Cisco-IOS-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco IOS" />
-<img src="https://img.shields.io/badge/Packet_Tracer-lab-1BA0D7?style=flat-square" alt="Packet Tracer" />
-<img src="https://img.shields.io/badge/GNS3-lab-6C3FD1?style=flat-square" alt="GNS3" />
+<img src="https://img.shields.io/badge/GNS3-6C3FD1?style=flat-square" alt="GNS3" />
 <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python" />
-<img src="https://img.shields.io/badge/Linux-learning-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux, learning" />
-<img src="https://img.shields.io/badge/AWS-learning-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS, learning" />
-<img src="https://img.shields.io/badge/CCNA-in_progress-F59E0B?style=flat-square&logo=cisco&logoColor=white" alt="CCNA, in progress" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/MS_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="MS Excel" />
+<img src="https://img.shields.io/badge/MS_Word-2B579A?style=flat-square&logo=microsoftword&logoColor=white" alt="MS Word" />
+<img src="https://img.shields.io/badge/AWS-learning-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS, learning" />
+<img src="https://img.shields.io/badge/CCNA-certified-34D399?style=flat-square&logo=cisco&logoColor=white" alt="CCNA, certified" />
 
 </div>
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/divider.svg" alt="" width="100%" />
+
+## 09 · Stats
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/sec-stats.svg" alt="git log --stat" width="100%" />
 
@@ -249,11 +277,13 @@ I also build real software. I wrote a desktop POS system that a working pharmacy
 
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/divider.svg" alt="" width="100%" />
 
+## 10 · Contact
+
 <img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/sec-contact.svg" alt="mail -s hello mohsin" width="100%" />
 
 <div align="center">
 
-### Need a network designed, configured or troubleshot? Or custom business software?
+### Available for CCNA-level network design, cloud networking, documentation and Python automation scripts
 
 <a href="mailto:mohsin161955@gmail.com"><img src="https://img.shields.io/badge/Message_me-5EEAD4?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Message me" /></a>
 
