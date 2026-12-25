@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/banner-glow.svg" alt="Mohsin Khan, Network Engineer. A packet travels from a lab network through an IPsec tunnel to an AWS VPC." width="100%" />
+<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/banner-glow.svg" alt="Mohsin Khan, Network Engineer. Multi-color animated aurora smoke behind the console." width="100%" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=5EEAD4&center=true&vCenter=true&width=760&height=45&lines=Networks+first.;CCNA+%E2%86%92+Python+%E2%86%92+Cloud+%E2%86%92+Automation;Designing+secure+and+redundant+networks;Open+to+freelance+network+projects" alt="Typing SVG" /></a>
 
