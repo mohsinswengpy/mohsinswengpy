@@ -1,6 +1,14 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/banner.svg" alt="Mohsin Khan, Network Engineer. A packet travels from a lab network through an IPsec tunnel to an AWS VPC." width="100%" />
+<!-- Top Hood Badge Row -->
+<img src="https://img.shields.io/badge/ONIQ-Developer_Hood-0d1117?style=for-the-badge&labelColor=FF4D8D&logo=terminal&logoColor=white" alt="Developer Hood" />
+<img src="https://img.shields.io/badge/CCNA-Certified-0d1117?style=for-the-badge&labelColor=10F5A0&logo=cisco&logoColor=white" alt="CCNA Certified" />
+<img src="https://img.shields.io/badge/Python-Automation-0d1117?style=for-the-badge&labelColor=9D4EDD&logo=python&logoColor=white" alt="Python Automation" />
+<img src="https://img.shields.io/badge/Cloud-In_Progress-0d1117?style=for-the-badge&labelColor=00E5FF&logo=amazonwebservices&logoColor=white" alt="Cloud In Progress" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/banner-glow.svg" alt="Mohsin Khan, Network Engineer. A packet travels from a lab network through an IPsec tunnel to an AWS VPC." width="100%" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=5EEAD4&center=true&vCenter=true&width=760&height=45&lines=Networks+first.;CCNA+%E2%86%92+Python+%E2%86%92+Cloud+%E2%86%92+Automation;Designing+secure+and+redundant+networks;Open+to+freelance+network+projects" alt="Typing SVG" /></a>
 
@@ -248,4 +256,45 @@ I also build real software. I wrote a desktop POS system that a working pharmacy
 <img src="https://img.shields.io/badge/MS_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="MS Excel" />
 <img src="https://img.shields.io/badge/MS_Word-2B579A?style=flat-square&logo=microsoftword&logoColor=white" alt="MS Word" />
 <img src="https://img.shields.io/badge/AWS-learning-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS, learning" />
-<img src="https://img.shields.io/badge/CC
+<img src="https://img.shields.io/badge/CCNA-certified-34D399?style=flat-square&logo=cisco&logoColor=white" alt="CCNA, certified" />
+
+</div>
+
+<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/divider.svg" alt="" width="100%" />
+
+## 09 · Stats
+
+<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/sec-stats.svg" alt="git log --stat" width="100%" />
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohsinswengpy&show_icons=true&hide_border=false&bg_color=0d1117&title_color=5eead4&text_color=c9d1d9&icon_color=fbbf24&border_color=1b2c4a&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohsinswengpy&layout=compact&bg_color=0d1117&title_color=5eead4&text_color=c9d1d9&border_color=1b2c4a" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=mohsinswengpy&background=0D1117&border=1B2C4A&stroke=1B2C4A&ring=5EEAD4&fire=FBBF24&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=5EEAD4&sideLabels=8FB3C9&dates=5D7E95" alt="Contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinswengpy&bg_color=0d1117&color=5eead4&line=22d3ee&point=ffffff&area=true&area_color=22d3ee&hide_border=true" width="100%" alt="Contribution graph" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/divider.svg" alt="" width="100%" />
+
+## 10 · Contact
+
+<img src="https://raw.githubusercontent.com/mohsinswengpy/mohsinswengpy/HEAD/sec-contact.svg" alt="mail -s hello mohsin" width="100%" />
+
+<div align="center">
+
+### Available for CCNA-level network design, cloud networking, documentation and Python automation scripts
+
+<a href="mailto:mohsin161955@gmail.com"><img src="https://img.shields.io/badge/Message_me-5EEAD4?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Message me" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=mohsinswengpy&label=Profile+Views&color=22d3ee&style=flat-square" alt="Profile views" />
+
+</div>
