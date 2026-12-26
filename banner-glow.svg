@@ -1,161 +1,170 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="auto" role="img" aria-label="Mohsin Khan, Network Engineer. Multi-color aurora smoke on corners and behind console.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="auto" role="img" aria-label="Mohsin Khan, Network Engineer. Dark blue and black live aurora banner.">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#120822"/>
-    <stop offset="50%" stop-color="#1E1038"/>
-    <stop offset="100%" stop-color="#0B192C"/>
+    <stop offset="0%" stop-color="#030712"/>
+    <stop offset="50%" stop-color="#081226"/>
+    <stop offset="100%" stop-color="#020617"/>
   </linearGradient>
 
-  <!-- Strong corner aurora gradients -->
-  <radialGradient id="cornerTopLeft" cx="0%" cy="0%" r="65%">
-    <stop offset="0%" stop-color="#FF2E88" stop-opacity="0.85"/>
-    <stop offset="40%" stop-color="#FF4D8D" stop-opacity="0.35"/>
-    <stop offset="100%" stop-color="#FF4D8D" stop-opacity="0"/>
+  <!-- Dark Blue & Steel Smoke Gradients -->
+  <radialGradient id="smokeBlue1" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.65"/>
+    <stop offset="50%" stop-color="#1E3A8A" stop-opacity="0.30"/>
+    <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0"/>
   </radialGradient>
-  <radialGradient id="cornerTopRight" cx="100%" cy="0%" r="65%">
-    <stop offset="0%" stop-color="#A855F7" stop-opacity="0.85"/>
-    <stop offset="40%" stop-color="#9D4EDD" stop-opacity="0.35"/>
-    <stop offset="100%" stop-color="#9D4EDD" stop-opacity="0"/>
+  <radialGradient id="smokeBlue2" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#0284C7" stop-opacity="0.60"/>
+    <stop offset="50%" stop-color="#0369A1" stop-opacity="0.25"/>
+    <stop offset="100%" stop-color="#0369A1" stop-opacity="0"/>
   </radialGradient>
-  <radialGradient id="cornerBottomLeft" cx="0%" cy="100%" r="70%">
-    <stop offset="0%" stop-color="#FFB703" stop-opacity="0.80"/>
-    <stop offset="45%" stop-color="#FFB703" stop-opacity="0.30"/>
-    <stop offset="100%" stop-color="#FFB703" stop-opacity="0"/>
+  <radialGradient id="smokeIce" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+    <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
   </radialGradient>
-  <radialGradient id="cornerBottomRight" cx="100%" cy="100%" r="75%">
-    <stop offset="0%" stop-color="#10F5A0" stop-opacity="0.85"/>
-    <stop offset="45%" stop-color="#10F5A0" stop-opacity="0.30"/>
-    <stop offset="100%" stop-color="#10F5A0" stop-opacity="0"/>
-  </radialGradient>
-
-  <!-- Center / Console smoke -->
-  <radialGradient id="smokeCyan" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.75"/>
-    <stop offset="45%" stop-color="#00E5FF" stop-opacity="0.30"/>
-    <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="smokeRose" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#FF2E88" stop-opacity="0.65"/>
-    <stop offset="50%" stop-color="#FF4D8D" stop-opacity="0.22"/>
-    <stop offset="100%" stop-color="#FF4D8D" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="smokeViolet" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#A855F7" stop-opacity="0.65"/>
-    <stop offset="50%" stop-color="#9D4EDD" stop-opacity="0.22"/>
-    <stop offset="100%" stop-color="#9D4EDD" stop-opacity="0"/>
+  <radialGradient id="cornerDeep" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2563EB" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
   </radialGradient>
 
   <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%" stop-color="#FFFFFF"/>
-    <stop offset="50%" stop-color="#FF8FB1"/>
-    <stop offset="100%" stop-color="#7DD3FC"/>
+    <stop offset="50%" stop-color="#93C5FD"/>
+    <stop offset="100%" stop-color="#38BDF8"/>
   </linearGradient>
   <linearGradient id="borderG" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#FF4D8D"/>
-    <stop offset="35%" stop-color="#9D4EDD"/>
-    <stop offset="70%" stop-color="#00E5FF"/>
-    <stop offset="100%" stop-color="#10F5A0"/>
+    <stop offset="0%" stop-color="#1D4ED8"/>
+    <stop offset="50%" stop-color="#0284C7"/>
+    <stop offset="100%" stop-color="#38BDF8"/>
   </linearGradient>
   <linearGradient id="consoleBg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#160A29" stop-opacity="0.82"/>
-    <stop offset="100%" stop-color="#0C1426" stop-opacity="0.88"/>
+    <stop offset="0%" stop-color="#060B19" stop-opacity="0.88"/>
+    <stop offset="100%" stop-color="#030712" stop-opacity="0.94"/>
   </linearGradient>
 </defs>
 
-<!-- Base -->
+<!-- Base Dark Black-Blue -->
 <rect width="1200" height="440" rx="18" fill="url(#bg)"/>
 
-<!-- CORNER SMOKE (Strong, Mobile Safe, No Blur Filter) -->
-<rect width="1200" height="440" rx="18" fill="url(#cornerTopLeft)"/>
-<rect width="1200" height="440" rx="18" fill="url(#cornerTopRight)"/>
-<rect width="1200" height="440" rx="18" fill="url(#cornerBottomLeft)"/>
-<rect width="1200" height="440" rx="18" fill="url(#cornerBottomRight)"/>
+<!-- LIVE ANIMATED SMOKE LAYERS (SMIL — Mobile & Desktop Safe) -->
+<g opacity="0.9">
+  <ellipse cx="760" cy="230" rx="300" ry="200" fill="url(#smokeBlue1)">
+    <animateTransform attributeName="transform" type="translate" values="-50 15; 70 -35; -30 45; -50 15" dur="14s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="940" cy="270" rx="320" ry="210" fill="url(#smokeBlue2)">
+    <animateTransform attributeName="transform" type="translate" values="50 -25; -60 35; 40 -45; 50 -25" dur="17s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="840" cy="140" rx="280" ry="180" fill="url(#smokeIce)">
+    <animateTransform attributeName="transform" type="translate" values="0 0; 60 70; -50 25; 0 0" dur="13s" repeatCount="indefinite"/>
+  </ellipse>
+</g>
 
-<!-- Layered console/center smoke -->
-<ellipse cx="760" cy="230" rx="300" ry="200" fill="url(#smokeRose)"/>
-<ellipse cx="920" cy="260" rx="310" ry="210" fill="url(#smokeCyan)"/>
-<ellipse cx="840" cy="140" rx="270" ry="180" fill="url(#smokeViolet)"/>
-<ellipse cx="1020" cy="330" rx="250" ry="170" fill="url(#cornerBottomRight)"/>
-<ellipse cx="680" cy="320" rx="230" ry="160" fill="url(#cornerBottomLeft)"/>
+<!-- Corner Smoke Animation -->
+<g opacity="0.8">
+  <ellipse cx="100" cy="50" rx="260" ry="180" fill="url(#cornerDeep)">
+    <animateTransform attributeName="transform" type="translate" values="0 0; 40 20; -20 10; 0 0" dur="16s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="1100" cy="390" rx="280" ry="190" fill="url(#smokeBlue1)">
+    <animateTransform attributeName="transform" type="translate" values="0 0; -50 -30; 30 -10; 0 0" dur="18s" repeatCount="indefinite"/>
+  </ellipse>
+</g>
 
-<!-- Extra soft glowing overlay near console boxes -->
-<rect x="620" y="130" width="560" height="260" rx="24" fill="url(#smokeCyan)" opacity="0.45"/>
-
-<!-- Tech Grid -->
-<g opacity="0.12" stroke="#7DD3FC" stroke-width="0.7">
+<!-- Subtle Tech Grid -->
+<g opacity="0.12" stroke="#38BDF8" stroke-width="0.7">
   <path d="M0 40H1200 M0 80H1200 M0 120H1200 M0 160H1200 M0 200H1200 M0 240H1200 M0 280H1200 M0 320H1200 M0 360H1200 M0 400H1200"/>
   <path d="M40 0V440 M80 0V440 M120 0V440 M160 0V440 M200 0V440 M240 0V440 M280 0V440 M320 0V440 M360 0V440 M400 0V440 M440 0V440 M480 0V440 M520 0V440 M560 0V440 M600 0V440 M640 0V440 M680 0V440 M720 0V440 M760 0V440 M800 0V440 M840 0V440 M880 0V440 M920 0V440 M960 0V440 M1000 0V440 M1040 0V440 M1080 0V440 M1120 0V440 M1160 0V440"/>
 </g>
 
 <!-- Left Content -->
 <text x="60" y="165" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" fill="url(#name)" letter-spacing="-1">Mohsin Khan</text>
-<text x="62" y="215" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#FF8FB1">Network Engineer</text>
-<text x="62" y="254" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#D6C6E8">Building networks in the lab, now taking them to the cloud.</text>
+<text x="62" y="215" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#60A5FA">Network Engineer</text>
+<text x="62" y="254" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#94A3B8">Building networks in the lab, now taking them to the cloud.</text>
 
 <!-- Status Pills -->
-<g font-family="Consolas,monospace" font-size="15" fill="#F5E6F0">
-  <rect x="62" y="284" width="115" height="34" rx="17" fill="#1E1038" stroke="#FF4D8D" stroke-width="1.5"/>
-  <circle cx="84" cy="301" r="4.5" fill="#34D399"/>
+<g font-family="Consolas,monospace" font-size="15" fill="#E2E8F0">
+  <rect x="62" y="284" width="115" height="34" rx="17" fill="#0B132B" stroke="#1D4ED8" stroke-width="1.5"/>
+  <circle cx="84" cy="301" r="4.5" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
   <text x="98" y="306">CCNA ✓</text>
 
-  <rect x="189" y="284" width="115" height="34" rx="17" fill="#1E1038" stroke="#9D4EDD" stroke-width="1.5"/>
-  <circle cx="211" cy="301" r="4.5" fill="#34D399"/>
+  <rect x="189" y="284" width="115" height="34" rx="17" fill="#0B132B" stroke="#0284C7" stroke-width="1.5"/>
+  <circle cx="211" cy="301" r="4.5" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" begin="0.3s" repeatCount="indefinite"/>
+  </circle>
   <text x="225" y="306">Python ✓</text>
 
-  <rect x="316" y="284" width="115" height="34" rx="17" fill="#1E1038" stroke="#00E5FF" stroke-width="1.5"/>
-  <circle cx="338" cy="301" r="4.5" fill="#FBBF24"/>
+  <rect x="316" y="284" width="115" height="34" rx="17" fill="#0B132B" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="338" cy="301" r="4.5" fill="#FBBF24">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+  </circle>
   <text x="352" y="306">Cloud</text>
 </g>
-<text x="62" y="348" font-family="Consolas,monospace" font-size="13" fill="#B8A8D0">green = done  ·  amber = learning now</text>
+<text x="62" y="348" font-family="Consolas,monospace" font-size="13" fill="#64748B">green = done  ·  amber = learning now</text>
 
 <!-- Bottom Console -->
 <rect x="50" y="372" width="520" height="46" rx="10" fill="url(#consoleBg)" stroke="url(#borderG)" stroke-width="1.5"/>
-<text x="66" y="400" font-family="Consolas,monospace" font-size="15" fill="#FF4D8D">$</text>
-<text x="84" y="400" font-family="Consolas,monospace" font-size="15" fill="#F5E6F0">whoami</text>
-<text x="150" y="400" font-family="Consolas,monospace" font-size="15" fill="#D6C6E8">mohsin, network engineer &amp; cloud learner</text>
-<rect x="472" y="387" width="9" height="16" fill="#00E5FF"/>
+<text x="66" y="400" font-family="Consolas,monospace" font-size="15" fill="#38BDF8">$</text>
+<text x="84" y="400" font-family="Consolas,monospace" font-size="15" fill="#F8FAFC">whoami</text>
+<text x="150" y="400" font-family="Consolas,monospace" font-size="15" fill="#94A3B8">mohsin, network engineer &amp; cloud learner</text>
+<rect x="472" y="387" width="9" height="16" fill="#38BDF8">
+  <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+</rect>
 
 <!-- Lab Box -->
 <rect x="640" y="150" width="230" height="170" rx="12" fill="url(#consoleBg)" stroke="url(#borderG)" stroke-width="1.5" stroke-dasharray="5 5"/>
-<text x="656" y="174" font-family="Consolas,monospace" font-size="12" fill="#D6C6E8">lab  192.168.0.0/16</text>
+<text x="656" y="174" font-family="Consolas,monospace" font-size="12" fill="#94A3B8">lab  192.168.0.0/16</text>
 
 <!-- AWS Box -->
 <rect x="972" y="150" width="196" height="170" rx="12" fill="url(#consoleBg)" stroke="url(#borderG)" stroke-width="1.5"/>
-<text x="988" y="174" font-family="Consolas,monospace" font-size="12" fill="#D6C6E8">AWS VPC  10.0.0.0/16</text>
+<text x="988" y="174" font-family="Consolas,monospace" font-size="12" fill="#94A3B8">AWS VPC  10.0.0.0/16</text>
 
-<!-- Links -->
-<g stroke="#9D4EDD" stroke-width="2.5">
+<!-- Links & Tunnel -->
+<g stroke="#1D4ED8" stroke-width="2.5">
   <line x1="688" y1="250" x2="722" y2="250"/>
   <line x1="762" y1="250" x2="809" y2="250"/>
   <line x1="1043" y1="250" x2="1086" y2="250"/>
 </g>
-<path d="M 826 250 C 886 150 966 150 1026 250" fill="none" stroke="#FFB703" stroke-width="3" stroke-dasharray="6 6"/>
-<text x="926" y="148" text-anchor="middle" font-family="Consolas,monospace" font-size="12" fill="#FFB703">IPsec tunnel</text>
+<path d="M 826 250 C 886 150 966 150 1026 250" fill="none" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6 6">
+  <animate attributeName="stroke-dashoffset" values="0;-24" dur="1.5s" repeatCount="indefinite"/>
+</path>
+<text x="926" y="148" text-anchor="middle" font-family="Consolas,monospace" font-size="12" fill="#38BDF8">IPsec tunnel</text>
 
-<!-- Nodes -->
-<g stroke="#FF4D8D" stroke-width="2" fill="#120822">
+<!-- Network Nodes -->
+<g stroke="#38BDF8" stroke-width="2" fill="#050B18">
   <rect x="658" y="236" width="28" height="18" rx="3"/><line x1="672" y1="254" x2="672" y2="262"/><line x1="664" y1="262" x2="680" y2="262"/>
   <rect x="722" y="242" width="40" height="16" rx="3"/>
   <circle cx="826" cy="250" r="17"/>
-  <polygon points="1026,229 1044,240 1044,260 1026,271 1008,260 1008,240" stroke="#00E5FF"/>
-  <rect x="1086" y="236" width="36" height="28" rx="4" stroke="#10F5A0"/>
+  <polygon points="1026,229 1044,240 1044,260 1026,271 1008,260 1008,240" stroke="#60A5FA"/>
+  <rect x="1086" y="236" width="36" height="28" rx="4" stroke="#34D399"/>
 </g>
-<g fill="#FFB703"><circle cx="732" cy="250" r="2"/><circle cx="742" cy="250" r="2"/><circle cx="752" cy="250" r="2"/></g>
-<g font-family="Consolas,monospace" font-size="12" fill="#F5E6F0" text-anchor="middle">
+<g fill="#38BDF8"><circle cx="732" cy="250" r="2"/><circle cx="742" cy="250" r="2"/><circle cx="752" cy="250" r="2"/></g>
+<g font-family="Consolas,monospace" font-size="12" fill="#F8FAFC" text-anchor="middle">
   <text x="826" y="254">R1</text><text x="1026" y="254">VGW</text><text x="1104" y="254">EC2</text>
-  <text x="672" y="290" fill="#B8A8D0">PC</text><text x="742" y="290" fill="#B8A8D0">SW</text><text x="826" y="290" fill="#B8A8D0">edge</text>
-  <text x="1026" y="298" fill="#B8A8D0">gateway</text><text x="1104" y="298" fill="#B8A8D0">10.0.1.10</text>
+  <text x="672" y="290" fill="#94A3B8">PC</text><text x="742" y="290" fill="#94A3B8">SW</text><text x="826" y="290" fill="#94A3B8">edge</text>
+  <text x="1026" y="298" fill="#94A3B8">gateway</text><text x="1104" y="298" fill="#94A3B8">10.0.1.10</text>
 </g>
 
-<!-- Packet Dots -->
-<circle cx="890" cy="182" r="5.5" fill="#FFB703"/>
-<circle cx="945" cy="195" r="5.5" fill="#FF4D8D"/>
-<circle cx="985" cy="222" r="5.5" fill="#00E5FF"/>
+<!-- Animated Packets along IPsec Tunnel -->
+<circle r="5.5" fill="#38BDF8">
+  <animateMotion dur="4s" repeatCount="indefinite" path="M 826 250 C 886 150 966 150 1026 250"/>
+</circle>
+<circle r="5.5" fill="#60A5FA">
+  <animateMotion dur="4s" begin="1.3s" repeatCount="indefinite" path="M 826 250 C 886 150 966 150 1026 250"/>
+</circle>
+<circle r="5.5" fill="#93C5FD">
+  <animateMotion dur="4s" begin="2.6s" repeatCount="indefinite" path="M 826 250 C 886 150 966 150 1026 250"/>
+</circle>
 
 <!-- Reply Ticker -->
 <rect x="700" y="346" width="430" height="36" rx="8" fill="url(#consoleBg)" stroke="url(#borderG)" stroke-width="1.5"/>
-<text x="716" y="369" font-family="Consolas,monospace" font-size="13" fill="#10F5A0">reply from 10.0.1.10 ttl=253 tunnel up</text>
+<text x="716" y="369" font-family="Consolas,monospace" font-size="13" fill="#94A3B8">ping 10.0.1.10 ...
+  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.55;0.6;1" dur="4.5s" repeatCount="indefinite"/>
+</text>
+<text x="716" y="369" font-family="Consolas,monospace" font-size="13" fill="#34D399" opacity="0">reply from 10.0.1.10 ttl=253 tunnel up
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.55;0.6;1" dur="4.5s" repeatCount="indefinite"/>
+</text>
 
-<!-- Border -->
+<!-- Outer Glass Border -->
 <rect x="1" y="1" width="1198" height="438" rx="18" fill="none" stroke="url(#borderG)" stroke-width="2"/>
 </svg>
